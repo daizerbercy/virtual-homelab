@@ -34,7 +34,7 @@ Our client and server have the following IP addresses:
 
 The WAN interface is connected to the VirtualBox NAT network.
 
-We configured our router [here](1-Connect-a-client-and-a-server-together) 
+We configured our router [here](1-Connect-a-client-and-a-server-together.md) 
 ## Configure NAT with nftables
 
 ### What is NAT?
