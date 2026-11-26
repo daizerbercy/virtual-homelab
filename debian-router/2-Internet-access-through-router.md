@@ -22,6 +22,7 @@ The router has three network interfaces:
 | enp0s3    | 10.0.2.15/24      | WAN   |
 | enp0s8    | 192.168.10.254/24 | LAN 1 |
 | enp0s9    | 192.168.20.254/24 | LAN 2 |
+
 ![image router network](screenshots/16-network-router-config.png)
 
 Our client and server have the following IP addresses:
